@@ -1,6 +1,7 @@
-# RBCC Company Field Trip | 红鸟挑战营企业实地调研
+# RBCC 公司参访 | Company Visits
 
-Preparation guides for the RBCC company visits on **December 15, 2026**. Each company has a Chinese and an English version.
+明天参访用的简单小抄。每家公司都有中文版和英文版。<br>
+Quick guides for tomorrow's company visits. Each guide is available in Chinese and English.
 
 ## Guides
 
@@ -10,13 +11,13 @@ Preparation guides for the RBCC company visits on **December 15, 2026**. Each co
 | AI² Robotics / 智平方科技 | [中文手册](02-智平方科技-实地调研手册.md) | [English guide](02-AI2-Robotics-Field-Research-Guide.md) |
 | Guangdong SIWUN Logistics Equipment Co., Ltd. / 广东信源物流设备有限公司 | [中文手册](03-广东信源物流-实地调研手册.md) | [English guide](03-SIWUN-Logistics-Field-Research-Guide.md) |
 
-## Important visit rules
+## 明天记得 | Remember
 
-- **No photos and no video.** Do not record audio unless the organizers and interviewees explicitly permit it.
-- Morning routes split across the two companies; each route needs at least two members of the same team, excluding the TA.
-- The afternoon visit to SIWUN is for all teams.
-- Treat the pain points in these guides as hypotheses to validate, not established company facts. Separate direct observations, interview statements, and team inferences.
+- **禁止拍照、录像。No photos or video.** 没有明确同意，也不要录音。Do not record audio unless you have permission.
+- 上午每条路线至少两名本组成员（不含 TA）。Each morning route needs at least two members of your team (not counting the TA).
+- 下午全队一起去信源。All teams visit SIWUN in the afternoon.
+- 手册里的“可能问题”只是猜想。Pain points in the guides are only guesses—check before presenting them as facts.
 
-## Scope and sources
+手册的问题、笔记格式和汇报提示都是为了帮大家明天快速上手。你们组的具体课题还没确定，所以主题关联只是参考。公司资料链接在每份手册最后；现场请听从工作人员安排，也不要记录保密内容。
 
-These are pre-visit research guides based on public company information and the event schedule shared by the team. The exact RBCC project topic has not been specified, so topic mappings are suggestions. Source links and access dates are listed in each guide. Confirm product details, customer needs, and any company claims during the visit; respect all safety, confidentiality, and recording restrictions.
+The questions and note templates are there to help you get started. Your team's exact topic is not listed, so the topic links are only suggestions. Sources are at the end of each guide. Follow the hosts' instructions and do not record confidential information.
